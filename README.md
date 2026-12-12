@@ -13,18 +13,13 @@ Beli for reading. A terminal app for ranking books using a Beli-style rating sys
 
 3. **Scores update automatically** — All books in a bucket are evenly spaced across its score range. Every time you add or remove a book, scores recalculate so rankings stay relative.
 
-## Setup
-
-```bash
-python3 -m venv venv
-venv/bin/pip install -r requirements.txt
-```
-
 ## Usage
 
 ```bash
-venv/bin/python run.py
+./run.sh
 ```
+
+The first run creates `venv/` and installs dependencies. If the folder moves and the venv breaks, `run.sh` rebuilds it.
 
 Use arrow keys to navigate menus, Enter to select.
 
